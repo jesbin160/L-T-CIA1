@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="data:,">
+  <title>Q5</title>
+</head>
+<body>
+  <h1>Q5 – Read XML File</h1>
+  <p>Open the browser developer console (F12) to view the output.</p>
+
+  <script>
+    // Fetch Q5.xml and display the XML content in the console
+    fetch("Q5.xml")
+      .then((response) => {
+        if (!response.ok) {
+          throw new Error("HTTP error! Status: " + response.status);
+        }
+        return response.text();
+      })
+      .then((xmlText) => {
+        console.log(xmlText);
+      })
+      .catch((error) => {
+        console.log("Error:", error.message);
+      });
+  </script>
+</body>
+</html>

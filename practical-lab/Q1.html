@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="data:,">
+  <title>Q1</title>
+</head>
+<body>
+  <h1>Q1 – Read JSON File</h1>
+  <p>Open the browser developer console (F12) to view the output.</p>
+
+  <script>
+    // Fetch Q1.json and display the JSON object in the console
+    fetch("Q1.json")
+      .then((response) => {
+        if (!response.ok) {
+          throw new Error("HTTP error! Status: " + response.status);
+        }
+        return response.json();
+      })
+      .then((data) => {
+        console.log(data);
+      })
+      .catch((error) => {
+        console.log("Error:", error.message);
+      });
+  </script>
+</body>
+</html>
